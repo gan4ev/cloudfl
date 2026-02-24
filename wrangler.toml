@@ -1,0 +1,22 @@
+name = "cloudfl"
+main = "src/index.ts"
+compatibility_date = "2024-03-20"
+compatibility_flags = ["nodejs_compat"]
+
+# KV Namespace binding
+[[kv_namespaces]]
+binding = "MY_KV"
+id = "c0ffee" # Placeholder ID for local dev
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "my-d1-db"
+database_id = "d1-c0ffee" # Placeholder ID for local dev
+
+# Hyperdrive binding
+[[hyperdrive]]
+binding = "HYPERDRIVE"
+id = "hyperdrive-c0ffee" # Placeholder ID for local dev
+# Important: Hyperdrive requires a local connection string for development
+localConnectionString = "postgresql://user:password@localhost:5432/my_database"
